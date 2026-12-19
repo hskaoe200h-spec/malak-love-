@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="key_chat_animation">0</string>
+    <string name="key_quick_position">top</string>
+    <boolean name="imsHideVStatus" value="false" />
+    <int name="key_updown_iconcolor" value="-1" />
+    <boolean name="abu_arab_key_fab_caht" value="true" />
+    <boolean name="newAttach_BottomDesign" value="false" />
+    <boolean name="hide_action_s" value="false" />
+    <boolean name="hide_action_m" value="false" />
+    <boolean name="Audio_sensor" value="false" />
+    <boolean name="Conv_call_btn" value="false" />
+    <string name="animation_drawableshatssss">0</string>
+    <boolean name="MasOption" value="true" />
+    <boolean name="Hide_div" value="false" />
+    <string name="key_admicon_list">0</string>
+    <boolean name="key_hide_unsaved_num" value="false" />
+    <int name="abu_arab_toast_status_tc" value="-1" />
+    <boolean name="abu_arab_toast_status_cs" value="true" />
+    <int name="intensitasshatrs" value="5" />
+    <boolean name="abu_arab_toast_status_el" value="false" />
+    <boolean name="MetaAI" value="true" />
+    <int name="intensitas" value="5" />
+    <boolean name="isDialogConfirmed" value="true" />
+    <boolean name="NameProf" value="false" />
+    <int name="quickText" value="-1" />
+    <string name="abu_arab_toast_profile_gv">0</string>
+    <int name="abu_arab_toast_typing_rd" value="23" />
+    <boolean name="key_snow_chats" value="false" />
+    <boolean name="enable_fivminstatus" value="true" />
+    <int name="abu_arab_toast_typing_bc" value="-14565277" />
+    <boolean name="key_snow_home" value="false" />
+    <boolean name="abu_arab_toast_online_el" value="false" />
+    <boolean name="key_hide_scrolldown" value="false" />
+    <boolean name="abu_arab_toast_typing_cs" value="true" />
+    <boolean name="abu_arab_toast_profile_bc_check" value="true" />
+    <int name="abu_arab_toast_typing_tc" value="-1" />
+    <boolean name="abu_arab_toast_online_bc_Gactive" value="false" />
+    <boolean name="bubble_more_options_dlg" value="false" />
+    <boolean name="disableDTTL" value="false" />
+    <boolean name="key_with_thumb" value="false" />
+    <boolean name="hide_action_mas" value="false" />
+    <boolean name="yo_hideinfo" value="true" />
+    <boolean name="abu_arab_play_voice_note" value="false" />
+    <string name="animation_drawable">0</string>
+    <boolean name="PicProf" value="false" />
+    <boolean name="Hide_contact_picker_section_recent_chats" value="false" />
+    <boolean name="abo_arab_audio_limit_check" value="true" />
+    <boolean name="direkt_link_degistir" value="false" />
+    <string name="key_custom_icondown">0</string>
+    <boolean name="abu_arab_toast_online_view" value="true" />
+    <boolean name="abu_arab_forward_tovoice" value="false" />
+    <string name="bubble_style">yousef</string>
+    <boolean name="abu_arab_toast_status_view" value="true" />
+    <boolean name="Hide_contact_picker_section_frequent_chats" value="false" />
+    <boolean name="status_wantsendconfirmation" value="true" />
+    <int name="abu_arab_toast_online_tc" value="-1" />
+    <boolean name="abu_arab_toast_online_Override" value="false" />
+    <boolean name="abu_arab_toast_profile_el" value="false" />
+    <boolean name="abu_arab_toast_online_cs" value="true" />
+    <boolean name="enable_statuspage_extras" value="true" />
+    <boolean name="key_carousel_view" value="false" />
+    <int name="abu_arab_toast_profile_bc_GOrient" value="0" />
+    <string name="home_stories_style">view</string>
+    <boolean name="hrotation" value="false" />
+    <int name="speedshats" value="10" />
+    <boolean name="abu_arab_toast_typing_el" value="false" />
+    <boolean name="abu_arab_image_quality" value="false" />
+    <string name="key_chats_listanimation">0</string>
+    <boolean name="statuschat" value="false" />
+    <boolean name="Up_size_limit" value="false" />
+    <boolean name="abu_arab_toast_profile_cs" value="true" />
+    <boolean name="abu_arab_toast_online_bc_check" value="false" />
+    <boolean name="imsHideRStatus" value="false" />
+    <boolean name="hide_translation_icon" value="false" />
+    <string name="abu_arab_toast_status_gv">0</string>
+    <boolean name="abu_arab_toast_profile_view" value="false" />
+    <boolean name="home_stories_key" value="false" />
+    <boolean name="custom_wall_profilepic" value="false" />
+    <int name="abu_arab_toast_online_bc" value="-14565277" />
+    <boolean name="Hide_contact_picker_section_other_contacts" value="false" />
+    <boolean name="stkr_wantsendconfirmation" value="true" />
+    <int name="abu_arab_toast_profile_tc" value="-1" />
+    <string name="ConvoEntry">7</string>
+    <string name="key_custom_iconup">0</string>
+    <int name="abu_arab_toast_online_rd" value="23" />
+    <string name="status_reaction">💜</string>
+    <string name="tick_style">allo</string>
+    <boolean name="Img_share_limit" value="true" />
+    <boolean name="read_more" value="false" />
+    <boolean name="Abu_Arab_Previewbtn" value="false" />
+    <boolean name="hide_fab" value="false" />
+    <int name="key_mas_setBackground_quick" value="-15393760" />
+    <boolean name="key_more_docs_send" value="true" />
+    <boolean name="key_hide_scrollup" value="false" />
+    <boolean name="yo_toast_status_override" value="false" />
+    <int name="abu_arab_toast_status_bc" value="-14565277" />
+    <int name="quickBK" value="-14565277" />
+    <string name="abu_arab_toast_typing_gv">0</string>
+    <boolean name="imsHideMStatus" value="false" />
+    <int name="speed" value="10" />
+    <boolean name="key_quick_view" value="false" />
+    <int name="abu_arab_toast_profile_rd" value="23" />
+    <boolean name="abuarab_media" value="true" />
+    <boolean name="admin_aboarab" value="false" />
+    <int name="mas_latarkontak2" value="-16734076" />
+    <boolean name="TxtSelect" value="true" />
+    <string name="abu_arab_quickcontact">1</string>
+    <boolean name="custom_wall" value="false" />
+    <int name="abu_arab_toast_status_rd" value="23" />
+    <int name="abu_arab_toast_profile_bc" value="-11906335" />
+    <int name="key_updown_bgcolor" value="-14565277" />
+    <int name="abu_arab_toast_profile_bc_GC" value="-4048840" />
+    <string name="key_pager_animation">0</string>
+    <boolean name="hide_action_a" value="false" />
+    <boolean name="Audio_ears" value="false" />
+    <boolean name="hide_action_b" value="false" />
+    <string name="inconvo_trans_option">in-y</string>
+    <boolean name="abu_arab_toast_typing_view" value="true" />
+    <boolean name="crotation" value="false" />
+    <string name="key_status_ui">3</string>
+    <boolean name="abu3arab_status_audio" value="false" />
+    <string name="hazar_bozkurt_sesler_gidenmesaj">0</string>
+    <boolean name="mesaj_sifreleme_etkin" value="false" />
+    <string name="mas_cozumleme_parolasi">12345</string>
+    <string name="hazar_bozkurt_sesler_gelenmesaj">0</string>
+    <boolean name="abu3arab_media_video_player" value="false" />
+    <boolean name="abu_arab_toast_profile_bc_Gactive" value="true" />
+    <string name="abu_arab_toast_online_gv">0</string>
+    <boolean name="abu_arab_status_and_photo" value="true" />
+    <int name="text_size_pick" value="15" />
+</map>
